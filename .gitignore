@@ -1,0 +1,21 @@
+# Emacs transient state and caches
+auto-save-list/
+eln-cache/
+elpa/
+tree-sitter/
+transient/
+history
+recentf.eld
+places.eld
+bookmarks
+.eshell-history
+.url-history
+tramp/
+.cache/
+
+# Backups and lock files
+*~
+\#*\#
+.\#*
+*.elc
+*.eln
